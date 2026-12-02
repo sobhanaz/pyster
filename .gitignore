@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Qt Creator / build output
+*.user
+build*/
+CMakeFiles/
+CMakeCache.txt
+*.exe
+*.obj
+
+# Result files written by the tool
+*_search.txt
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

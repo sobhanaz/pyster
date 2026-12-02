@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>../Python File/Main.py</file>
+        <file>../Python File/PSX_20231202_100243.png</file>
+    </qresource>
+</RCC>
